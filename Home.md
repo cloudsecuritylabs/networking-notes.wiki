@@ -1,9 +1,6 @@
 # Switch - show mac address
 ```
-Switch>
 Switch>en
-Switch#show mac
-Switch#show mac add
 Switch#show mac address-table 
           Mac Address Table
 -------------------------------------------
