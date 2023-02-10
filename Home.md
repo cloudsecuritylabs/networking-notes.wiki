@@ -8,7 +8,7 @@
 - special config is needed. DHCP relay is required.
 
 # Loopback - 16 million IPs lost!!
-IPv4:127.0.0.0/16
+IPv4:127.0.0.0/8
 IPv6::1
 
 # Loopback interface is completely diffrent (associated with Routers / switches)
