@@ -8,7 +8,8 @@
 - special config is needed. DHCP relay is required.
 
 # Loopback - 16 million IPs lost!!
-127.0.0.0/16
+IPv4:127.0.0.0/16
+IPv6::1
 
 # Switch - show mac address
 ```
