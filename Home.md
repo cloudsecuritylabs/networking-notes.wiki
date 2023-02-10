@@ -1,3 +1,15 @@
+# Directed Broadcast
+- 172.16.255.255
+
+# Local Broadcast
+- 255.255.255.255
+
+# VLAN to VLAN DHCP
+- special config is needed. DHCP relay is required.
+
+# Loopback - 16 million IPs lost!!
+127.0.0.0/16
+
 # Switch - show mac address
 ```
 Switch>en
