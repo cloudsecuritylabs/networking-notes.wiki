@@ -11,6 +11,9 @@
 IPv4:127.0.0.0/16
 IPv6::1
 
+# Loopback interface is completely diffrent (associated with Routers / switches)
+10.1.1.1/32
+
 # Switch - show mac address
 ```
 Switch>en
